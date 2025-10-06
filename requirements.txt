@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+huggingface-hub
+chromadb
+sentence-transformers
+tiktoken
+requests
+python-dotenv
+bs4
